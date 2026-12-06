@@ -1,0 +1,19 @@
+# Thư viện cho dự án phân tích dữ liệu bán xe đạp 2013-2023
+# Cài đặt:  pip install -r requirements.txt
+
+# Ứng dụng web
+streamlit>=1.30
+
+# Xử lý dữ liệu
+pandas>=2.0
+numpy>=1.24
+
+# Vẽ biểu đồ (seaborn cần >=0.12 vì code dùng errorbar=None)
+matplotlib>=3.7
+seaborn>=0.12
+
+# Mô hình hồi quy tuyến tính
+scikit-learn>=1.3
+
+# Chạy file notebook (.ipynb)
+notebook
